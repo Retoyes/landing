@@ -1,0 +1,126 @@
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:#f4f4f4;
+}
+
+.container{
+  width:900px;
+  margin:0 auto;
+}
+
+header{
+  height:300px;
+  background:url('https://trybuna.sumy.ua/wp-content/uploads/2018/04/Ozero-CHeha-800x362.jpg') center/cover;
+  color:white;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:40px;
+  font-weight:bold;
+  text-shadow:2px 2px 5px black;
+}
+
+/* 2 КОЛОНКИ */
+#two_line{
+  width:900px;
+  height:620px;
+  background:Cornsilk;
+}
+
+.t_left,.t_right{
+  width:450px;
+  height:620px;
+}
+
+.t_left{float:left;}
+.t_right{float:right;}
+
+.text,.img_l{
+  width:430px;
+  height:300px;
+  margin:10px;
+}
+
+.text{
+  text-align:justify;
+  text-indent:30px;
+}
+
+.img_l{
+  text-align:center;
+  display:table-cell;
+  vertical-align:middle;
+}
+
+.f_img{
+  height:200px;
+}
+
+/* 2x2 */
+#two_img{
+  width:900px;
+  height:520px;
+  background:BlanchedAlmond;
+  clear:both;
+}
+
+.two_img_text{
+  height:150px;
+  text-align:justify;
+  text-indent:30px;
+  padding:10px;
+}
+
+.two_img_line{height:170px;}
+
+.tw_line{
+  margin:5px;
+  height:150px;
+}
+
+.lf_im{
+  width:45%;
+  display:inline-block;
+  text-align:center;
+}
+
+.tw_img-size-line{
+  height:150px;
+}
+
+/* 3 В РЯД */
+#three_img{
+  width:900px;
+  height:520px;
+  background:Cornsilk;
+}
+
+.three_img_text{
+  height:100px;
+  text-align:justify;
+  text-indent:30px;
+  padding:10px;
+}
+
+.three_img_line{height:200px;}
+
+.line{
+  margin:5px;
+  height:190px;
+}
+
+.l_im{
+  width:31%;
+  display:inline-block;
+  margin-right:10px;
+}
+
+.img-size-line{
+  height:130px;
+}
+
+.w1{
+  text-align:center;
+  font-weight:bold;
+}
